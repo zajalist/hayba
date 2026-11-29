@@ -23,7 +23,7 @@
     "gen:plumb-enums": "npx tsx scripts/gen-plumb-enums.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.10.0",
+    "@anthropic-ai/sdk": "^1.14.0",
     "@hayba/brain-protocol": "0.1.0",
     "@distube/ytdl-core": "^5.2.1",
     "@modelcontextprotocol/sdk": "^1.30.0",
@@ -32,7 +32,7 @@
     "express-rate-limit": "8.7.5",
     "js-yaml": "5.5.0",
     "minisearch": "^7.2.0",
-    "openai": "^7.60.0",
+    "openai": "^7.65.0",
     "youtube-transcript-api": "^3.0.6",
     "zod": "^4.4.3"
   },
